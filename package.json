@@ -1,0 +1,30 @@
+{
+  "name": "cryptotax",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "ts-node src/main.ts",
+    "dev": "nodemon --watch src --exec ts-node src/main.ts",
+    "gen:proto": "buf generate"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/google-protobuf": "^3.15.12",
+    "@types/node": "^24.3.0",
+    "nodemon": "^3.1.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.13.4",
+    "@noble/secp256k1": "^3.0.0",
+    "axios": "^1.12.2",
+    "bech32": "2.0.0",
+    "dotenv": "^17.2.3",
+    "google-protobuf": "^4.0.0",
+    "mongodb": "^6.20.0"
+  }
+}

@@ -1,0 +1,6 @@
+.env
+/node_modules
+/message_types
+/docs
+/data
+/src/deprecated

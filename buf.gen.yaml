@@ -1,0 +1,10 @@
+version: v2
+plugins:
+  - local: protoc-gen-ts
+    out: ./src/protoc
+    opt: generate_server=true,generate_client=true
+inputs:
+  - git_repo: https://github.com/cosmos/cosmos-sdk.git
+    branch: main
+    subdir: proto
+    
